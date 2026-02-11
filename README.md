@@ -79,3 +79,20 @@ Open Task Scheduler (`taskschd.msc`) to modify the sync time or disable the task
 - `credentials.json` - Security key for Google API.
 - `setup_schedule.ps1` - PowerShell tool to automate Windows task creation.
 - `dist/` - Contains the compiled `.exe` version.
+
+---
+
+## 🧹 Cleanup & Uninstallation
+
+### Cleaning Up Temporary Files
+The EXE version extracts temporary Python libraries to run. Usually, these are deleted automatically, but if you want to clear them manually:
+1. Press `Win + R`, type `%TEMP%`, and press Enter.
+2. Look for folders starting with `_MEI` and delete them.
+
+### Removing Build Files
+If you see a `build/` folder or a `.spec` file, these are temporary files created during the EXE compilation process. You can safely delete them to save space; only the `dist/` folder is required to run the EXE.
+
+### Complete Uninstallation
+To completely remove this tool from your system:
+1. **Remove Task**: Open **Task Scheduler**, find the "Firebird to Google Sheets Sync" task, right-click and **Delete**.
+2. **Delete Folder**: Delete the entire `AutoScript` folder from your computer.

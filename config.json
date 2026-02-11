@@ -1,0 +1,8 @@
+{
+  "fdb_path": "__put_your_fdb_path_here__",
+  "fdb_user": "__put_your_fdb_user_here__",
+  "fdb_password": "__put_your_fdb_password_here__",
+  "query": "__put_your_query_here__",
+  "spreadsheet": "__put_your_spreadsheet_here__",
+  "sheet": "__put_your_sheet_here__"
+}
